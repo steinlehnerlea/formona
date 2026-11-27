@@ -8,8 +8,21 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav><div class="wrap"><a href="index.html"><img src="assets/logo-bordeaux.png" alt="formona"></a></div></nav>
-<main class="legal aura-soft">
+<nav>
+  <div class="wrap">
+    <a class="home" href="index.html"><img src="assets/logo-wine.png" alt="formona – home"></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu" onclick="var m=document.getElementById('menu');var o=m.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="product.html">Product</a></li>
+      <li><a href="science.html">Science</a></li>
+      <li><a href="journey.html">Our journey</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="mailto:lea.steinlehner@tum.de">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+<main class="legal">
   <div class="wrap">
     <h1>Datenschutzerklärung</h1>
     <h2>1. Verantwortliche Stelle</h2>
@@ -26,5 +39,11 @@
     <p><a href="index.html">← Zurück zur Startseite</a></p>
   </div>
 </main>
+<footer>
+  <div class="wrap">
+    <div><img src="assets/logo-white.png" alt="formona"><p class="claim">Read your body. Own your health.</p></div>
+    <div>© 2026 <span class="brand">formona</span> · Munich<a href="mailto:lea.steinlehner@tum.de">Contact</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div>
+  </div>
+</footer>
 </body>
 </html>
