@@ -67,7 +67,7 @@ nav ul a:hover, nav ul a[aria-current="page"] { color: var(--magenta); border-bo
 .hero { padding: 0; display: grid; grid-template-columns: 1.15fr .85fr; min-height: 620px; }
 .hero .copy { padding: 110px 48px 90px max(24px, calc((100vw - var(--max)) / 2 + 24px)); display: flex; flex-direction: column; justify-content: center; }
 .hero .logo { width: min(430px, 90%); margin-bottom: 10px; }
-.hero .claim { font-family: var(--label); text-transform: uppercase; letter-spacing: .24em; color: var(--ink); font-size: 14px; margin: 0 0 40px; }
+.hero .claim { font-family: var(--label); text-transform: uppercase; letter-spacing: .24em; color: var(--emerald); font-size: 14px; margin: 0 0 40px; }
 .hero h1 { font-size: clamp(20px, 2.1vw, 26px); font-family: var(--label); color: var(--ink); letter-spacing: .08em; line-height: 1.45; max-width: 22em; margin-bottom: 26px; }
 .hero .meta { font-family: var(--label); font-size: 11px; letter-spacing: .24em; text-transform: uppercase; }
 .hero .art { background: url(assets/wave.webp) center / cover no-repeat, var(--night); min-height: 420px; }
