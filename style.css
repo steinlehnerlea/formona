@@ -241,3 +241,6 @@ footer a { margin-left: 22px; text-decoration: none; letter-spacing: .15em; text
 .timeline p.crit { margin-top: 10px; padding-top: 8px; border-top: 1px solid rgba(255,255,255,.25); font-size: 12.5px; opacity: .85; }
 .accel img { height: 46px; width: auto; }
 @media (max-width: 560px) { .accel { flex-wrap: wrap; } }
+.accel { display: block; }
+.accel img { display: block; margin-bottom: 14px; }
+.accel-line { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
